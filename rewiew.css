@@ -1,0 +1,32 @@
+.nav-link {
+    margin-left: 20px;
+}
+
+.nav-link:hover {
+    transition: 0.2s;
+    border-bottom: 1px solid red;
+    
+}
+
+.btnall:hover {
+    background-color: #E8333A !important;
+}
+
+.main_btn:hover {
+    background-color: #E8333A !important;
+}
+
+.partners{
+    padding: 90px;
+    border-bottom: 0.05px solid;
+}
+
+.partners_logo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.new_btn {
+    display: block;
+    margin: 0 auto;
+}
